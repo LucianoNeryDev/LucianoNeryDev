@@ -3,14 +3,14 @@
   echo eW91IHJlYWQgdGhlIHNvdXJjZSwgc28geW91J3JlIG15IGtpbmQgb2YgY2xpZW50LiBzYXkgaGk6IGh0dHBzOi8vbHVjaWFub25lcnkuZGV2L2NvbnRhY3Q= | base64 -d
 -->
 
-<a href="https://lucianonery.dev"><img src="https://lucianonery.dev/gh/terminal.svg" width="100%" alt="A terminal: neofetch prints a pixel portrait of Luciano Nery next to role full-stack developer, focus secdevops and self-hosted everything, then the three latest posts from lucianonery.dev/blog and live contribution numbers from git.lucianonery.dev."></a>
+<a href="https://lucianonery.dev"><img src="https://lucianonery.dev/gh/terminal.svg" width="100%" alt="A terminal: neofetch prints a pixel portrait of Luciano Nery next to role software engineer, focus infrastructure and electronics, then the three latest posts from lucianonery.dev/blog and live contribution numbers from git.lucianonery.dev."></a>
 
 <pre>
 <b>$</b> whoami
-luciano nery: full-stack developer · secdevops · self-hosted everything
+luciano nery: software engineer · infrastructure · electronics
 
 <b>$</b> cat focus.txt
-software that solves problems · ci/cd that deploys itself · infra I own
+full-stack applications · self-hosted systems · embedded devices
 
 <b>$</b> ls ~/shipping
 <a href="https://github.com/LucianoNeryDev/scrollfilm">scrollfilm/</a>  <a href="https://github.com/LucianoNeryDev/fatturapa">fatturapa/</a>  <a href="https://github.com/LucianoNeryDev/nomad-platform">nomad-platform/</a>  <a href="https://github.com/LucianoNeryDev/strix-acp">strix-acp/</a>
@@ -45,10 +45,10 @@ uid   Luciano Nery &lt;luciano@lucianonery.dev&gt;
 LUCIANO(1)                     User Commands                     LUCIANO(1)
 
 NAME
-       luciano - full-stack developer with a secdevops focus
+       luciano - software engineer working on infrastructure and electronics
 
 SYNOPSIS
-       luciano [--site] [--app] [--infra] [--audit] <i>problem</i>
+       luciano [--site] [--app] [--infra] [--devices] [--audit] <i>problem</i>
 
 DESCRIPTION
        Takes a problem from a first conversation to software running in
@@ -61,6 +61,7 @@ OPTIONS
        --app      full-stack apps: TypeScript, Python, Go, PostgreSQL
        --infra    Nomad, Ansible, Headscale; deploys with health checks
                   and automatic rollback
+       --devices  microcontroller firmware, connected sensors and automation
        --audit    secret scanning, hardening, automated pentests (Strix)
 
 ENVIRONMENT
@@ -78,7 +79,7 @@ BUGS
 SEE ALSO
        <a href="https://lucianonery.dev">lucianonery.dev(7)</a>, <a href="https://lucianonery.dev/works">works(5)</a>, <a href="https://lucianonery.dev/projects">projects(5)</a>
 
-                                 2026-11-30                       LUCIANO(1)
+                                 2026-12-14                       LUCIANO(1)
 </pre>
 </details>
 

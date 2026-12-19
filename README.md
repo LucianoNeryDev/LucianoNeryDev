@@ -5,82 +5,71 @@
 
 <a href="https://lucianonery.dev"><img src="https://lucianonery.dev/gh/terminal.svg" width="100%" alt="A terminal: neofetch prints a pixel portrait of Luciano Nery next to role software engineer, focus infrastructure and electronics, then the three latest posts from lucianonery.dev/blog and live contribution numbers from git.lucianonery.dev."></a>
 
-<pre>
-<b>$</b> whoami
-luciano nery: software engineer · infrastructure · electronics
+**Luciano Nery**, software engineer in Brescia, Italy. I work on backend
+services, infrastructure and systems: Linux, networking, Nomad and Ansible
+fleets, and the full-stack applications that run on them.
 
-<b>$</b> cat focus.txt
-full-stack applications · self-hosted systems · embedded devices
+[Website](https://lucianonery.dev) ·
+[CV (PDF)](https://lucianonery.dev/cv/luciano-nery-cv-en.pdf) ·
+[LinkedIn](https://linkedin.com/in/lucianonerydev) ·
+[Forgejo](https://git.lucianonery.dev/LucianoNeryDev) ·
+[Contact](https://lucianonery.dev/contact)
 
-<b>$</b> ls ~/shipping
-<a href="https://github.com/LucianoNeryDev/scrollfilm">scrollfilm/</a>  <a href="https://github.com/LucianoNeryDev/fatturapa">fatturapa/</a>  <a href="https://github.com/LucianoNeryDev/nomad-platform">nomad-platform/</a>  <a href="https://github.com/LucianoNeryDev/strix-acp">strix-acp/</a>
+**Where the code lives.** My development happens on a self-hosted Forgejo
+instance at [git.lucianonery.dev](https://git.lucianonery.dev/LucianoNeryDev):
+issues, pull requests, protected branches and the production pipelines are
+there. GitHub receives a mirror of the public repositories, and where a repository
+carries a GitHub workflow it runs there without any secrets. GitHub
+contribution counts therefore understate my activity.
 
-<b>$</b> cat ~/.stack
-[lang]   typescript  python  go  sql  bash
-[web]    vue  nuxt  node  fastapi  postgresql  drizzle  vitest
-[infra]  nomad  ansible  docker  headscale  nginx  cloudflare
-[ci]     forgejo-actions  github-actions  gitleaks  staging-before-prod
-[sec]    strix  ssh-hardening  signed-commits  deny-by-default-acls
+## Selected projects
 
-<b>$</b> curl -sL <a href="https://lucianonery.dev">lucianonery.dev</a>
-# the whole site, as text. try it.
-</pre>
+| Project | What it is |
+| --- | --- |
+| [nomad-platform](https://github.com/LucianoNeryDev/nomad-platform) | Ansible, Headscale and Nomad for a small multi-provider fleet: mTLS and ACLs, health-gated deploys, deny-by-default private network, age-encrypted backups. |
+| [scrollfilm](https://github.com/LucianoNeryDev/scrollfilm) | A film you scrub with the scroll. H.264 decoded with WebCodecs around the playhead and drawn with WebGL, aimed at cheap phones. npm package. |
+| [openagency-social](https://github.com/LucianoNeryDev/openagency-social) | Banditore: a self-hosted, multi-tenant social media publishing engine with a job queue, retries and the official Meta and YouTube APIs. |
+| [fatturapa](https://github.com/LucianoNeryDev/fatturapa) | Builds and validates Italian electronic invoices (FatturaPA FPR12) from integer cents. Zero runtime dependencies, TypeScript. |
+| [web-framework-bench](https://github.com/LucianoNeryDev/web-framework-bench) | The same developer blog built in 13 web stacks (24 configurations) and measured the same way on two cloud VMs. |
+| [t3-fleet-dashboard](https://github.com/LucianoNeryDev/t3-fleet-dashboard) | Unofficial native GTK4 monitor for T3 Code hosts, agents and resources. |
 
-<pre>
-<b>$</b> gpg --fingerprint luciano@lucianonery.dev
-pub   rsa3072 2026-08-21 [SC] [expires: 2028-08-20]
-      F34A 727E EDFF EA80 D1DB  9A85 A868 EF09 39B0 249C
-uid   Luciano Nery &lt;luciano@lucianonery.dev&gt;
+More, including client work and write-ups with their trade-offs, at
+[lucianonery.dev/projects](https://lucianonery.dev/projects) and
+[lucianonery.dev/blog](https://lucianonery.dev/blog).
 
-<b>$</b> ssh-keygen -lf <a href="https://lucianonery.dev/ssh.pub">luciano.pub</a>
-256 SHA256:cWQ9iNfWodjbQOtkMy1elU8f9RE9KbbPkdl2MnLZgPU luciano@lucianonery.dev (ED25519)
+## Stack
 
-<b>$</b> curl -sL <a href="https://lucianonery.dev/key.asc">lucianonery.dev/key.asc</a> | gpg --import
-</pre>
+```text
+languages  TypeScript, Python, Go, SQL, Bash
+web        Vue, Nuxt, Node.js, FastAPI, PostgreSQL, Vitest
+infra      Nomad, Ansible, Docker, Headscale, nginx, Cloudflare
+delivery   Forgejo Actions, GitHub Actions, gitleaks, staging before production
+security   SSH hardening, signed commits, deny-by-default ACLs, Strix
+```
+
+## Verify who I am
+
+My commits are signed and my keys are published on my own domain.
 
 <details>
-<summary><code>$ man luciano</code></summary>
+<summary>GPG and SSH public keys</summary>
 
-<pre>
-LUCIANO(1)                     User Commands                     LUCIANO(1)
+```text
+$ gpg --fingerprint luciano@lucianonery.dev
+pub   rsa3072 2026-08-21 [SC] [expires: 2028-08-20]
+      F34A 727E EDFF EA80 D1DB  9A85 A868 EF09 39B0 249C
+uid   Luciano Nery <luciano@lucianonery.dev>
 
-NAME
-       luciano - software engineer working on infrastructure and electronics
+$ ssh-keygen -lf luciano.pub
+256 SHA256:cWQ9iNfWodjbQOtkMy1elU8f9RE9KbbPkdl2MnLZgPU luciano@lucianonery.dev (ED25519)
+```
 
-SYNOPSIS
-       luciano [--site] [--app] [--infra] [--devices] [--audit] <i>problem</i>
+Import the GPG key: `curl -sL https://lucianonery.dev/key.asc | gpg --import`  
+SSH public key: <https://lucianonery.dev/ssh.pub>
 
-DESCRIPTION
-       Takes a problem from a first conversation to software running in
-       production, and keeps the infrastructure it runs on: a Nomad cluster
-       on a self-hosted mesh, a Forgejo forge with protected branches and
-       signed commits, staging before every release.
-
-OPTIONS
-       --site     websites for businesses: Nuxt, prerendered, on the edge
-       --app      full-stack apps: TypeScript, Python, Go, PostgreSQL
-       --infra    Nomad, Ansible, Headscale; deploys with health checks
-                  and automatic rollback
-       --devices  microcontroller firmware, connected sensors and automation
-       --audit    secret scanning, hardening, automated pentests (Strix)
-
-ENVIRONMENT
-       LANG       pt_BR, en, it_IT
-       TZ         Europe/Rome
-
-FILES
-       <a href="https://lucianonery.dev/blog">~/blog</a>     build logs, including what went wrong
-       <a href="https://git.lucianonery.dev/LucianoNeryDev">~/forge</a>    the canonical repositories; GitHub is the mirror
-
-BUGS
-       Will measure before believing a benchmark.
-       Replies the same day. Report at <a href="https://lucianonery.dev/contact">lucianonery.dev/contact</a>.
-
-SEE ALSO
-       <a href="https://lucianonery.dev">lucianonery.dev(7)</a>, <a href="https://lucianonery.dev/works">works(5)</a>, <a href="https://lucianonery.dev/projects">projects(5)</a>
-
-                                 2026-12-14                       LUCIANO(1)
-</pre>
 </details>
+
+I reply the same day at [lucianonery.dev/contact](https://lucianonery.dev/contact).
+The whole site is also readable as text: `curl -sL lucianonery.dev`.
 
 <!-- gur sbetr vf gur erny bar: tvg.yhpvnabarel.qri -->

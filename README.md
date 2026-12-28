@@ -9,6 +9,10 @@
 services, infrastructure and systems: Linux, networking, Nomad and Ansible
 fleets, and the full-stack applications that run on them.
 
+Available for freelance work, remote across the EU: a new site, an app, or
+changes to one you already have.
+[Tell me about your project](https://lucianonery.dev/contact).
+
 [Website](https://lucianonery.dev) ·
 [CV (PDF)](https://lucianonery.dev/cv/luciano-nery-cv-en.pdf) ·
 [LinkedIn](https://linkedin.com/in/lucianonerydev) ·
@@ -19,8 +23,8 @@ fleets, and the full-stack applications that run on them.
 instance at [git.lucianonery.dev](https://git.lucianonery.dev/LucianoNeryDev):
 issues, pull requests, protected branches and the production pipelines are
 there. GitHub receives a mirror of the public repositories, and where a repository
-carries a GitHub workflow it runs there without any secrets. GitHub
-contribution counts therefore understate my activity.
+carries a GitHub workflow it runs there without any secrets. Part of the work is done by agents and the graph counts mirrored commits too,
+so read the counts as volume, not authorship.
 
 ## Selected projects
 
